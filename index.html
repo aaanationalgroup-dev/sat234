@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SAT Reading and Writing: Completing the Text with Precision</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SAT Text Completion">
+    </head>
+<body>
+
+    <header>
+        <h1>SAT Reading and Writing: Completing the Text with Precision</h1>
+    </header>
+
+    <main id="app-container">
+        <section id="home-screen">
+            <div class="content-box">
+                <button id="play-intro-btn">
+                    <span role="img" aria-label="Speaker icon">🔊</span> Play Introduction (Female US Voice)
+                </button>
+                <div id="intro-text-content">
+                    <p class="intro-paragraph">
+                        This section tests your mastery of vocabulary in context, specifically your ability to choose the word or phrase that most logically and precisely completes a text. To succeed, you may first read the entire passage to understand its full meaning, context, and tone. Then, analyze how the missing word relates to the surrounding sentences. Often, the best choice will be a synonym or antonym for a concept already presented or implied in the text. Look for signal words like "despite," "thus," "however," "rather," or "for example" to guide your understanding of the relationship between the ideas. The most precise word is the one that fits both the grammatical structure and the specific semantic demands of the sentence.
+                    </p>
+                    <p class="context-note">
+                        **Contextual Note:** The SAT Reading and Writing section typically contains 54 questions total, divided into four modules. The first five questions of each of the two Reading and Writing modules you provided examples for are representative of the "Completing the Text" question type (sometimes called "Words in Context"). Assuming a structure of two main modules for the combined Reading and Writing portion, these 10 questions would represent approximately 18.5% of the total 54 questions.
+                    </p>
+                </div>
+
+                <div class="strategy-box">
+                    <h2>Strategy for Success (Key Techniques)</h2>
+                    <ol>
+                        <li>**Read for Context:** Never look at the choices immediately. Read the entire passage first to grasp the central idea and the intended meaning of the sentence containing the blank.</li>
+                        <li>**Use Your Own Word:** Before looking at the options, mentally insert a simple word or phrase that accurately conveys the meaning needed.</li>
+                        <li>**Check Signal Words:** Pay close attention to transition words (e.g., although, despite, rather, therefore, because, thus). These words tell you whether the missing word should support the existing text (synonym/continuation) or contradict it (antonym/contrast).</li>
+                        <li>**Evaluate Precision:** Compare your word to the choices. The correct answer is the one that is not only generally correct but also the most precise and appropriate in terms of academic tone and specific context.</li>
+                    </ol>
+                </div>
+
+                <button id="start-practice-btn" class="primary-btn">Start Practice</button>
+            </div>
+        </section>
+
+        <section id="quiz-screen" class="hidden">
+            <p id="question-counter">Question 1 of 70</p>
+            <div class="question-container">
+                <p id="question-text"></p>
+                <div id="options-container" class="options-grid">
+                    </div>
+            </div>
+
+            <div class="controls-container">
+                <button id="hint-btn" class="control-btn">Hint</button>
+                <button id="solution-btn" class="control-btn">Solution</button>
+                <button id="next-btn" class="control-btn" disabled>Next</button>
+            </div>
+
+            <div id="feedback-area" class="feedback-box hidden">
+                <p id="hint-text" class="hidden"></p>
+                <p id="solution-text" class="hidden"></p>
+            </div>
+        </section>
+
+        <section id="results-screen" class="hidden">
+            <div class="content-box">
+                <h2>Practice Report</h2>
+                <button id="play-report-btn">
+                    <span role="img" aria-label="Speaker icon">🔊</span> Play Report
+                </button>
+                <div id="score-text"></div>
+                <div id="encouragement-text"></div>
+
+                <div class="results-actions">
+                    <button id="go-home-btn" class="secondary-btn">Home</button>
+                    <button id="restart-practice-btn" class="primary-btn">Restart Practice</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
